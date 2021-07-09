@@ -2,7 +2,7 @@ Welcome to the GLUE_CPP wiki!
 
 # Contents
 
-*  **[GLUE structure]()**
+*  **[GLUE structure](https://github.com/danecross/GLUE_CPP/wiki/GLUE_CPP-structure)**
 
     Gives an overview of the directory structure
 *  **[Axis Convergence Documentation]()**
