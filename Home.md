@@ -11,7 +11,3 @@ Welcome to the GLUE_CPP wiki!
 *  **[Shell Analysis Documentation]()**
 
     Lists the usable functions of `constant_density_shells.cc` located in the `lib` directory
-
-*  **[Ellipse Functions Documentation]()**
-
-    Lists the usable functions of `ellipse_functions.cc` located in the `lib` directory
