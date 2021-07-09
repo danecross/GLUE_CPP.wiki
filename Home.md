@@ -2,7 +2,7 @@ Welcome to the GLUE_CPP wiki!
 
 # Prerequisites for using GLUE
 - Install the [Eigen C++ library](https://eigen.tuxfamily.org/index.php?title=Main_Page), and add the path to the $(INCL) variables in all of the Makefiles.
-- In order to run the python script for plotting results, type `export PYTHONPATH = $PYTHONPATH:/absolute/path/to/GLUE_CPP/lib` into your terminal
+- In order to run the python script for plotting results, type `export PYTHONPATH = $PYTHONPATH:/absolute/path/to/GLUE_CPP/lib` into your terminal. See the [GLUE_CPP structure](https://github.com/danecross/GLUE_CPP/wiki/GLUE_CPP-structure) page for more information about the tests.
 
 # Contents
 
